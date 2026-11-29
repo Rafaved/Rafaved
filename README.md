@@ -1,16 +1,17 @@
-## Hi there 👋
+# Olá, eu sou o Rafael Barbosa 👋
 
-<!--
-**Rafaved/Rafaved** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Análise e Desenvolvimento de Sistemas** na **FIAP**, com objetivo de atuar nas áreas de **Engenharia de Dados** ou **Desenvolvimento Back-end**.
 
-Here are some ideas to get you started:
+### 🚀 Em busca do primeiro estágio
+Estou me preparando para conquistar minha primeira oportunidade de estágio em tecnologia. No dia a dia, busco evoluir na prática resolvendo exercícios de lógica de programação em **Python**, construindo projetos de modelagem e consultas em bancos de dados relacionais (**SQL**) e registrando minha evolução constantemente com commits aqui no GitHub.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Também servi ao **Exército Brasileiro (TG-02078)**, experiência que fortaleceu minha disciplina, resiliência e comprometimento.
+
+### 🛠️ Tecnologias que estudo e pratico
+* **Linguagens:** Python, SQL, JavaScript
+* **Bancos de Dados:** SQL Server, PostgreSQL, MySQL
+* **Web:** HTML5, CSS3
+* **Ferramentas:** Git, GitHub, VS Code
+
+### 📫 Contato
+* **LinkedIn:** [linkedin.com/in/rafael-barbosa-8b936634a](https://www.linkedin.com/in/rafael-barbosa-8b936634a)
