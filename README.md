@@ -8,9 +8,8 @@ Estou me preparando para conquistar minha primeira oportunidade de estágio em t
 Também servi ao **Exército Brasileiro (TG-02078)** 🪖, experiência que fortaleceu minha disciplina, resiliência e comprometimento.
 
 ### 🛠️ Tecnologias que estudo e pratico
-* **Linguagens:** Python, SQL, JavaScript
-* **Bancos de Dados:** SQL Server, PostgreSQL, MySQL
-* **Web:** HTML, CSS
+* **Linguagens:** Python e SQL
+* **Bancos de Dados:** SQL Server e MySQL
 * **Ferramentas:** Git, GitHub, VS Code
 
 ### 📫 Contato
